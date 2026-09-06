@@ -1,0 +1,11 @@
+
+
+class eat 
+public static void eat{
+	System.out.println("humans eat");
+}
+class main {
+    public static void main(String a []) {
+        eat output = new eat();
+		System.out.println(output());
+    }
