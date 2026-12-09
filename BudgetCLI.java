@@ -1,4 +1,4 @@
-simport java.util.Scanner;
+import java.util.Scanner;
 public class BudgetCLI {
 public static int[] amount = {0, 0, 0, 0};
 public  static void expenses(Scanner scanner){

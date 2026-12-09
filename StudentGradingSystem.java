@@ -1,4 +1,4 @@
-import java.util.Scanner;
+
 public class StudentGradingSystem { 
     public static void main(String[] args) {
         String[] studentNames = {"James Opatola", "John Doe", "Jane Smith", "Alice Johnson", "Bob Brown"}; 
