@@ -34,13 +34,13 @@ public class Account {
         }
 
        }
-       public void withdraw(double amount){
+       public void withdraw(double amount) throws InsufficientFundsException{
         if (amount>0){
             if (amount<=balance){
                 balance-=amount;
             }
             else{
-                System.out.println("Insufficient funds!");
+                throw new InsufficientFundsException("Insufficient Funds!");
             }
         }
         else{

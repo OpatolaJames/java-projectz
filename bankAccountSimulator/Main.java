@@ -8,13 +8,19 @@ public class Main {
             //System.out.println(acc.getAccountNumber());
             //acc.deposit(0);
             //System.out.println(acc.getBalance());
-            acc.withdraw(200);
+            try {
+                acc.withdraw(200);
             System.out.println(acc.getBalance());
             acc.withdraw(-10);
             System.out.println(acc.getBalance());
             acc.withdraw(99999999);
-            System.out.println(acc.getBalance());
+            
 
+            } catch (InsufficientFundsException e) {
+                
+                System.out.println(e.getMessage()); 
+
+            }System.out.println(acc.getBalance());
              //Account accc = new Account(1234567890, "opajr", -500);
              //System.out.println(accc.getBalance());
         }
