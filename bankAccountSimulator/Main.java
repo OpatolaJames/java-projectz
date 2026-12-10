@@ -3,11 +3,17 @@ package bankAccountSimulator;
 public class Main {
     public static void main(String[] args) {
         Account acc = new Account(1234567890, "opajr", 1_000_000);
-            System.out.println(acc.getBalance());
+            //System.out.println(acc.getBalance());
             //System.out.println(acc.getOwnerName());
             //System.out.println(acc.getAccountNumber());
-            acc.deposit(0);
+            //acc.deposit(0);
+            //System.out.println(acc.getBalance());
+            acc.withdraw(200);
             System.out.println(acc.getBalance());
-    }
+            acc.withdraw(-10);
+            System.out.println(acc.getBalance());
+            acc.withdraw(99999999);
+            System.out.println(acc.getBalance());
+        }
     }
     

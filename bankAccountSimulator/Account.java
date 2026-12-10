@@ -27,6 +27,20 @@ public class Account {
         else{
             System.out.println("Deposit must be positive!");
         }
+
+       }
+       public void withdraw(double amount){
+        if (amount>0){
+            if (amount<=balance){
+                balance-=amount;
+            }
+            else{
+                System.out.println("Insufficient funds!");
+            }
+        }
+        else{
+            System.out.println("Withdrawal must be positive!");
+        }
        }
 }
 
