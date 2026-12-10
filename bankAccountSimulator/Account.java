@@ -14,7 +14,12 @@ public class Account {
         public long getAccountNumber(){
             return accountNumber;
         }
+
+        
        public Account(long accountNumber, String ownerName, double balance){
+        if (balance<0){
+            throw new IllegalArgumentException("starting balance cannot be negative!");
+        }
         this.accountNumber = accountNumber;
         this.ownerName =  ownerName;
         this.balance = balance;
