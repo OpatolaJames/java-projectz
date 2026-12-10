@@ -15,8 +15,8 @@ public class Main {
             acc.withdraw(99999999);
             System.out.println(acc.getBalance());
 
-             Account accc = new Account(1234567890, "opajr", -500);
-             System.out.println(accc.getBalance());
+             //Account accc = new Account(1234567890, "opajr", -500);
+             //System.out.println(accc.getBalance());
         }
     }
     
