@@ -2,7 +2,10 @@ package bankAccountSimulator;
 
 public class Main {
     public static void main(String[] args) {
-        new Account(1234567890, "opajr", 1_000_000);
-}
+        Account acc = new Account(1234567890, "opajr", 1_000_000);
+            System.out.println(acc.getBalance());
+            System.out.println(acc.getOwnerName());
+            System.out.println(acc.getAccountNumber());
+    }
     }
     

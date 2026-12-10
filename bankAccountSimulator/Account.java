@@ -5,11 +5,20 @@ public class Account {
        private long accountNumber;
        private String ownerName;
        private double balance;
-    
+        public double getBalance(){
+            return balance;
+        } 
+        public String getOwnerName(){
+            return ownerName;
+        }
+        public long getAccountNumber(){
+            return accountNumber;
+        }
        public Account(long accountNumber, String ownerName, double balance){
         this.accountNumber = accountNumber;
         this.ownerName =  ownerName;
         this.balance = balance;
+        
        }
 }
 
