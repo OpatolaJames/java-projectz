@@ -20,6 +20,14 @@ public class Account {
         this.balance = balance;
         
        }
+       public void deposit(double amount){
+        if(amount>0){
+            balance+= amount;
+        }
+        else{
+            System.out.println("Deposit must be positive!");
+        }
+       }
 }
 
   
