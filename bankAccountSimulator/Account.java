@@ -25,12 +25,13 @@ public class Account {
         this.balance = balance;
         
        }
+       //Deposit
        public void deposit(double amount){
         if(amount>0){
             balance+= amount;
         }
         else{
-            System.out.println("Deposit must be positive!");
+           new IllegalArgumentException("Deposit must be positive!");
         }
 
        }
@@ -44,7 +45,7 @@ public class Account {
             }
         }
         else{
-            System.out.println("Withdrawal must be positive!");
+            new IllegalArgumentException("Deposit must be positive!");
         }
        }
 }
