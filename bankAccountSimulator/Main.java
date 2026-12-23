@@ -2,27 +2,33 @@ package bankAccountSimulator;
 
 public class Main {
     public static void main(String[] args) {
-        Account acc = new Account(1234567890, "opajr", 1_000_000);
-            //System.out.println(acc.getBalance());
-            //System.out.println(acc.getOwnerName());
-            //System.out.println(acc.getAccountNumber());
-            //acc.deposit(0);
-            //System.out.println(acc.getBalance());
-            try {
-                acc.withdraw(200);
-            System.out.println(acc.getBalance());
-            acc.withdraw(-10);
-            System.out.println(acc.getBalance());
-            acc.withdraw(99999999);
-            
-
-            } catch (InsufficientFundsException e) {
-                
-                System.out.println(e.getMessage()); 
-
-            }System.out.println(acc.getBalance());
-             //Account accc = new Account(1234567890, "opajr", -500);
-             //System.out.println(accc.getBalance());
+        Account acc = new Account(1234567890, "opajr", 1000);
+        acc.deposit(500);
+        try {
+            acc.withdraw(200);
+        } catch (InsufficientFundsException e) {
+            System.out.println(e.getMessage());
         }
+        acc.printStatement();
+
+        // System.out.println(acc.getBalance());
+        // System.out.println(acc.getOwnerName());
+        // System.out.println(acc.getAccountNumber());
+        // acc.deposit(0);
+        // System.out.println(acc.getBalance());
+        // try {
+        // acc.withdraw(200);
+        // System.out.println(acc.getBalance());
+        // acc.withdraw(-10);
+        // System.out.println(acc.getBalance());
+        // acc.withdraw(99999999);
+
+        // } catch (InsufficientFundsException e) {
+
+        // System.out.println(e.getMessage());
+
+        // }System.out.println(acc.getBalance());
+        // Account accc = new Account(1234567890, "opajr", -500);
+        // System.out.println(accc.getBalance());
     }
-    
+}
