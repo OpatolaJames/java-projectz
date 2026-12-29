@@ -8,4 +8,12 @@ public class Bank {
         Account acc = new Account(accountNumber, ownerName, startingBalance);
         accounts.put(accountNumber, acc);
     }
+    public Account getAccount(long accountNumber) throws AccountNotFoundException {
+    Account acc = accounts.get(accountNumber);
+    if (acc == null) {
+        throw new AccountNotFoundException("Account not found for account number: " + accountNumber);
+    }
+    return acc;
+}
+
 }
