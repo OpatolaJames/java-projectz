@@ -1,19 +1,37 @@
 package bankAccountSimulator;
-
+import java.util.Scanner;
 public class Main {
      public static void main(String[] args) {
         Bank bank = new Bank();
-bank.createAccount(1234567890L, "opajr", 1000);
-bank.createAccount(1111111111L, "temi", 200);
-try {
-    bank.transfer(1234567890L, 1111111111L, 300);
-    System.out.println(bank.getAccount(1234567890L).getBalance());
-    System.out.println(bank.getAccount(1111111111L).getBalance());
-} catch (AccountNotFoundException e) {
-    System.out.println(e.getMessage());
-} catch (InsufficientFundsException e) {
-    System.out.println(e.getMessage());
+
+        Scanner input = new Scanner(System.in);
+boolean running = true;
+while (running) {
+    System.out.println("1. Create account");
+    System.out.println("2. Deposit");
+    System.out.println("3. Withdraw");
+    System.out.println("4. Transfer");
+    System.out.println("5. Statement");
+    System.out.println("0. Exit");
+    System.out.print("Choose: ");
+    int choice = input.nextInt();
+    if (choice == 0) {
+        running = false;
+    } else {
+        System.out.println("You chose " + choice);
+    }
 }
+// bank.createAccount(1234567890L, "opajr", 1000);
+// bank.createAccount(1111111111L, "temi", 200);
+// try {
+//     bank.transfer(1234567890L, 1111111111L, 300);
+//     System.out.println(bank.getAccount(1234567890L).getBalance());
+//     System.out.println(bank.getAccount(1111111111L).getBalance());
+// } catch (AccountNotFoundException e) {
+//     System.out.println(e.getMessage());
+// } catch (InsufficientFundsException e) {
+//     System.out.println(e.getMessage());
+// }
 //     Bank bank = new Bank();
 // bank.createAccount(1234567890, "opajr", 1000);
 // try {
