@@ -15,5 +15,12 @@ public class Bank {
     }
     return acc;
 }
+    public void transfer(long fromNumber, long toNumber, double amount)
+        throws AccountNotFoundException, InsufficientFundsException {
+    Account from = getAccount(fromNumber);
+    Account to = getAccount(toNumber);
+    from.withdraw(amount);
+    to.deposit(amount);
+}
 
 }
