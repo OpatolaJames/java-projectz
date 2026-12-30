@@ -30,6 +30,14 @@ public class NumberGuesser { // Start of the program file
     if (secretGuess == userInput) { // Did they nail the secret number?
         System.out.println("Correct! you got it in " + guessCounter + " guesses."); // Celebrate and show how many tries it took
         break; // Stop the game loop right now since they won
+    } else if (guessCounter> 100) { // Did they type a number bigger than 100?
+        System.out.println("Guess>>> " + userInput); // Show back the bad thing they typed
+        System.out.println(userInput + " is invalid). Please guess a number between 1 and 100."); // Tell them to type a real number
+        continue; // Jump right back up to check their next try
+    } else if (guessCounter <1) { // Did they type a number smaller than 1?
+        System.out.println("Guess>>> " + userInput); // Show back the bad thing they typed
+        System.out.println(userInput + " is invalid). Please guess a number between 1 and 100."); // Tell them to type a real number
+        continue; // Jump right back up to check their next try
     } else if (guessCounter >= 7) { // Missed it, and that was their 7th try?
         System.out.println("Sorry, you've used all your attempts. The number was " + secretGuess); // Game over, reveal the answer
         break; // Stop the game loop right now since tries are up
